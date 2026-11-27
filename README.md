@@ -1,6 +1,6 @@
-# The Henschel Wish Book
+# The Henschel Wishlist
 
-A public, magazine-style Christmas wish list for Alex, Maggie, Averie, Zach and the household.
+A public, magazine-style family wishlist for Alex, Maggie, Averie, Zach and the household: birthdays, holidays and everyday wants, all year.
 
 ## How the system fits together
 

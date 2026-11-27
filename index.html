@@ -5,45 +5,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="wishbook-max-price" content="250">
 <meta name="wishbook-api" content="https://script.google.com/macros/s/AKfycbz-7p5kvc_WifYZgNewqQwOM9kL6AEVcyfn7OxF1hw4lsY3aQuBc6kddpQ-Rqdzg7U/exec">
-<meta name="description" content="The Henschel family Christmas wish list, with prices checked every morning.">
-<meta property="og:title" content="The Henschel Wish Book">
+<meta name="description" content="The Henschel family wishlist: birthdays, holidays and everyday wants, with prices checked every morning.">
+<meta property="og:title" content="The Henschel Wishlist">
 <meta property="og:description" content="Gift ideas for Alex, Maggie, Averie, Zach and Coby, with today's best prices.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/icon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#123527">
+<meta name="theme-color" content="#1F2A3A">
 <meta property="og:image" content="https://alexhenschel.github.io/Henschel-Wishlist/icons/icon-512.png">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Henschel Family Wish Book</title>
+<title>The Henschel Wishlist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a department-store holiday "wish book" — spruce masthead, one section per person opening with a fit card, product plates in a catalog grid, price tags as the loudest type. */
+/* Layout: a year-round family catalog — slate masthead, one section per person opening with a fit card, product plates in a catalog grid, price tags as the loudest type. */
 :root{
-  --paper:#F5F7F4; --card:#FFFFFF; --plate:#E6ECE7; --plate-ink:#2C4A3B;
-  --ink:#17221C; --muted:#56655C; --rule:#D5DDD6;
-  --mast-bg:#123527; --mast-fg:#F3F6F2; --mast-muted:#A9C2B4;
-  --spruce:#1F5A42; --berry:#B3122E; --gold:#A8812A; --on-accent:#FFFFFF;
-  --ok:#2C7A4E; --warn:#8F6200; --chip:#E9EEEA; --greige:#D8CDBE; --greige-ink:#3B3128; --greige-muted:#6E6153;
+  --paper:#F7F5F1; --card:#FFFFFF; --plate:#ECE8E1; --plate-ink:#3E4A5A;
+  --ink:#1C2129; --muted:#5E6672; --rule:#DCD8D0;
+  --mast-bg:#1F2A3A; --mast-fg:#F4F2EE; --mast-muted:#AEB8C6;
+  --spruce:#2E6170; --berry:#B8432A; --gold:#A87628; --on-accent:#FFFFFF;
+  --ok:#2F7A55; --warn:#8F6200; --chip:#EEEAE3; --greige:#D8CDBE; --greige-ink:#3B3128; --greige-muted:#6E6153;
   --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --body:"Figtree","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#0D1813; --card:#13221A; --plate:#1A2D23; --plate-ink:#9FD0B6;
-  --ink:#E7EEE9; --muted:#95A79C; --rule:#26392F;
-  --mast-bg:#08120D; --mast-fg:#EEF3EF; --mast-muted:#8DAA9A;
-  --spruce:#7FC7A1; --berry:#FF5C70; --gold:#DDB860; --on-accent:#0D1813;
-  --ok:#6FCF97; --warn:#E6B450; --chip:#1A2D23; --greige:#3A332B; --greige-ink:#EFE7DC; --greige-muted:#B8AA98; color-scheme:dark;}}
+  --paper:#12161C; --card:#1A2029; --plate:#222A35; --plate-ink:#A9BBD0;
+  --ink:#E8EAEE; --muted:#9AA3AF; --rule:#2C3440;
+  --mast-bg:#0C1016; --mast-fg:#EEF0F3; --mast-muted:#8E9AAA;
+  --spruce:#7FB8C6; --berry:#FF7A5C; --gold:#E0B565; --on-accent:#12161C;
+  --ok:#6FCF97; --warn:#E6B450; --chip:#222A35; --greige:#3A332B; --greige-ink:#EFE7DC; --greige-muted:#B8AA98; color-scheme:dark;}}
 :root[data-theme="dark"]{
-  --paper:#0D1813; --card:#13221A; --plate:#1A2D23; --plate-ink:#9FD0B6;
-  --ink:#E7EEE9; --muted:#95A79C; --rule:#26392F;
-  --mast-bg:#08120D; --mast-fg:#EEF3EF; --mast-muted:#8DAA9A;
-  --spruce:#7FC7A1; --berry:#FF5C70; --gold:#DDB860; --on-accent:#0D1813;
-  --ok:#6FCF97; --warn:#E6B450; --chip:#1A2D23; --greige:#3A332B; --greige-ink:#EFE7DC; --greige-muted:#B8AA98; color-scheme:dark;}
+  --paper:#12161C; --card:#1A2029; --plate:#222A35; --plate-ink:#A9BBD0;
+  --ink:#E8EAEE; --muted:#9AA3AF; --rule:#2C3440;
+  --mast-bg:#0C1016; --mast-fg:#EEF0F3; --mast-muted:#8E9AAA;
+  --spruce:#7FB8C6; --berry:#FF7A5C; --gold:#E0B565; --on-accent:#12161C;
+  --ok:#6FCF97; --warn:#E6B450; --chip:#222A35; --greige:#3A332B; --greige-ink:#EFE7DC; --greige-muted:#B8AA98; color-scheme:dark;}
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
@@ -224,8 +224,8 @@ td.num{font-variant-numeric:tabular-nums;text-align:right}
 
 <header class="mast">
   <div class="wrap">
-    <div class="mast-top"><span class="eyebrow" style="color:inherit">Christmas 2026 · Vol. I</span><span class="eyebrow" style="color:inherit" id="lastCheck">Prices checked daily</span></div>
-    <h1>The Henschel <em>Wish Book</em></h1>
+    <div class="mast-top"><span class="eyebrow" style="color:inherit">Year-round · Always open</span><span class="eyebrow" style="color:inherit" id="lastCheck">Prices checked daily</span></div>
+    <h1>The Henschel <em>Wishlist</em></h1>
     <div class="mast-sub"><span><strong>Alex, Maggie, Averie, Zach &amp; Coby</strong></span><span>Every price links to where you can buy it. Check items off when you do.</span></div>
   </div>
 </header>
@@ -368,7 +368,7 @@ function cardHtml(o){
     h+='<details class="also"><summary>Also checked ('+also.length+')</summary><ul>'+also.map(a=>{const u=safeUrl(a.url);return '<li>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">':'')+esc(a.name)+(u?'</a>':'')+' — '+money(a.price)+(a.retailer?' at '+esc(a.retailer):'')+(a.note?' ('+esc(a.note)+')':'')+'</li>';}).join("")+'</ul></details>';
   }
   if(pend&&pend.stage==="confirm"){
-    h+='<div class="confirm" role="group" aria-label="Confirm purchase"><p><b>Mark as bought?</b> It disappears from the list for everyone. Details stay private from the family until after the holiday.</p>'+
+    h+='<div class="confirm" role="group" aria-label="Confirm purchase"><p><b>Mark as bought?</b> It disappears from the list for everyone. Details stay private from the family until after it’s been given.</p>'+
       '<div class="field"><label for="buyer-'+esc(id)+'">Your name (optional)</label><input id="buyer-'+esc(id)+'" data-pf="buyer" data-id="'+esc(id)+'" value="'+esc(pend.buyer||"")+'" autocomplete="name" maxlength="60"></div>'+
       '<div class="btns"><button class="btn" data-action="confirm" data-id="'+esc(id)+'">Mark bought</button><button class="btn ghost" data-action="cancel" data-id="'+esc(id)+'">Cancel</button></div></div>';
   }else if(pend&&pend.stage==="counting"){
@@ -442,7 +442,7 @@ function renderSizeBand(){
 function renderSections(){
   const box=document.getElementById("sections");
   const pids=PEOPLE_ORDER.filter(pid=>S.people[pid]).concat(Object.keys(S.people).filter(k=>!PEOPLE_ORDER.includes(k)));
-  if(!pids.length){box.innerHTML=S.got.people?'<div class="empty">The list is empty for now. Check back soon.</div>':'<div class="empty" style="margin-top:30px">Opening the wish book…</div>';return;}
+  if(!pids.length){box.innerHTML=S.got.people?'<div class="empty">The list is empty for now. Check back soon.</div>':'<div class="empty" style="margin-top:30px">Opening the wishlist…</div>';return;}
   let h="";
   for(const pid of pids){
     if(S.f.person!==pid)continue;
@@ -473,7 +473,7 @@ function renderAdd(){
   const who='<div class="field"><label for="a-person">For</label><select id="a-person">'+ids.map(pid=>'<option value="'+esc(pid)+'"'+(pid===A.person?' selected':'')+'>'+esc(S.people[pid].name)+'</option>').join("")+'</select></div>';
   const code='<div class="field"><label for="a-code">Family passcode</label><input id="a-code" type="password" autocomplete="current-password" value="'+esc(store.get("wb-code"))+'"></div>';
   const by='<div class="field"><label for="a-by">Your name</label><input id="a-by" maxlength="60" autocomplete="name" value="'+esc(store.get("wb-name"))+'"></div>';
-  let h='<div class="wrap owner"><div><p class="eyebrow">Wish List Uploader</p><h2>Add to the Wish Book</h2><p class="meta" style="font-size:15px;margin-top:8px">Paste a product link or upload a screenshot. It goes into the Sheet’s Inbox, and the next morning’s check turns it into a priced item on the list.</p></div>';
+  let h='<div class="wrap owner"><div><p class="eyebrow">Wish List Uploader</p><h2>Add to the Wishlist</h2><p class="meta" style="font-size:15px;margin-top:8px">Paste a product link or upload a screenshot. It goes into the Sheet’s Inbox, and the next morning’s check turns it into a priced item on the list.</p></div>';
   if(S.got.items&&!(S.meta&&S.meta.adding)){h+='<div class="notice">Adding from the site switches on once Alex sets the family passcode. Until then, send ideas to Alex.</div></div>';el.innerHTML=h;return;}
   h+='<div class="tabs2" role="tablist"><button class="chip" role="tab" data-action="addTab" data-id="wish" aria-pressed="'+(A.tab==="wish")+'">A gift idea</button><button class="chip" role="tab" data-action="addTab" data-id="pref" aria-pressed="'+(A.tab==="pref")+'">A preference</button></div>';
   if(A.tab==="wish"){
